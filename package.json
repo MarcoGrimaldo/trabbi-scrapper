@@ -1,0 +1,31 @@
+{
+  "name": "trabbi-scraper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc -p tsconfig.json",
+    "enqueue:sample": "tsx src/scripts/enqueueSample.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "bullmq": "^5.7.3",
+    "cheerio": "^1.0.0-rc.12",
+    "ioredis": "^5.3.2",
+    "libphonenumber-js": "^1.10.53",
+    "node-fetch": "^3.3.2",
+    "pino": "^9.4.0",
+    "undici": "^6.19.8",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.2",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}
